@@ -1,0 +1,1 @@
+This is the TAMS Wiki. We use the wiki to capture meetings, notes and ideas that aren't ready to be part of the main repository. Compared to the main repository, the wiki doesn't undergo review, and is generally more contemporaneous.
