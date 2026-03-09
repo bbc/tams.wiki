@@ -3,7 +3,7 @@ This is the TAMS Wiki. We use the wiki to capture meetings, notes and ideas that
 # Notes from TSC meetings
 TSC meeting notes are captured in wiki pages based on the year the meeting took place, with the newest at the top.
 
-- [2026](./TSC-Meetings-2026.md)
+- [[2026|TSC-Meetings-2026]]
 
 # Agenda
 The standing agenda for TAMS TSC meetings:

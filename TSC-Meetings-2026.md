@@ -1,7 +1,7 @@
-<!--Use the template below for new meeting - edit agenda as needed
+<!--Use the template below for new meetings - edit agenda as needed
 # 2026-XX-YY
 
-_TSC Members Attending: _
+*Attendees: *
 
 ## Agenda
 * Review the project board
@@ -15,7 +15,7 @@ _TSC Members Attending: _
 
 # 2026-02-23
 
-_Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Robin F, Dan J, Richard Lynton-Evans, Chris Swan _
+*Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Robin F, Dan J, Richard Lynton-Evans, Chris Swan*
 
 ## Agenda
 
