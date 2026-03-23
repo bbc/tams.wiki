@@ -13,6 +13,53 @@
 ## Topic
 -->
 
+# 2026-03-23
+
+*Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Dan J, Richard Lynton-Evans, Robert W *
+
+## Agenda
+* Look at open/blocked PRs
+* TAMS project planning board
+* TSC membership update
+* Other governance matters
+* AOB
+
+
+## Open Pull Requests
+- Profiles #130: has generated some work for John. Needs to have a chat with Dan about greedy match, and then make corresponding changes after decision at TAMSCon
+- Init Segments #167: good discussion at TAMSCon, need to write up new option, and reject some. **Sam to put some notes on the PR about TAMSCon discussion**
+- Decision Principles #172: needs wider review, but no significant objections to date
+- Role Naming Convention #173: good discussion inside BBC R&D - need to get more input from internal stakeholder, will then update the ADR with a bit more detail to make a decision
+  - JB: It's probably the right place to put the virtual track number for an NLE to understand - we should have a think about that one
+  - RW: Have a first turn to write up where we got to and talk to internal team, and then we have that discussion more widely
+- Integrity models #176: waiting on James back from leave
+- Flow examples #177: needs review
+- Remaining count/offset references #180: needs review
+
+## Project Planning
+Sam gave a demo of the project planning board
+- SMG: Will look at giving TSC members write access to repo
+- JB: Adding a PR pushing to "in review" might not make sense - does that necessarily mean it's in review?
+- RLE: Seems good enough for now
+- DJ: We view the PR as the act of the change, rather than that being the review of the change
+- RLE: Do we anticipate putting these issues and items out to the community? At what point do we ask for feedback?
+  - JB: How much of this can the world see
+  - SMG: All of it, broadly
+  - JB: Should be clear when something is ready for review. A PR doesn't necessarily mean we want comments yet, it might be an early draft!
+  - RLE: Is that the last point where the community can comment?
+- SMG: Can we do draft PRs? Would that keep it as In Progress until it's marked as Ready for Review
+- SMG: Should there be a "TSC discuss" column? It's not getting detailed review, but needs a sense-check that we're happy to take the plunge on the change? Or is the tsc-discuss tag enough?
+- JB: This might be where write access becomes important for us, because there might be limits to what we can drive forward
+
+## TSC Membership Update
+EOIs are being reviewed, and discussions are ongoing within the TSC. Looking to come to a conclusion next week.
+
+## Other Governance
+Sam, Rob and Leila will do some desk research on host organisations based on the questions from last time, and report back.
+
+## AOB
+None
+
 # 2026-02-23
 
 *Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Robin F, Dan J, Richard Lynton-Evans, Chris Swan*
