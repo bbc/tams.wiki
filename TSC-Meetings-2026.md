@@ -1,7 +1,7 @@
 <!--Use the template below for new meetings - edit agenda as needed
 # 2026-XX-YY
 
-*Attendees: *
+*Attendees:*
 
 ## Agenda
 * Review the project board
@@ -15,7 +15,7 @@
 
 # 2026-03-23
 
-*Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Dan J, Richard Lynton-Evans, Robert W *
+*Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Dan J, Richard Lynton-Evans, Robert W*
 
 ## Agenda
 * Look at open/blocked PRs
