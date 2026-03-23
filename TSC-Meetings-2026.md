@@ -26,15 +26,15 @@
 
 
 ## Open Pull Requests
-- Profiles #130: has generated some work for John. Needs to have a chat with Dan about greedy match, and then make corresponding changes after decision at TAMSCon
-- Init Segments #167: good discussion at TAMSCon, need to write up new option, and reject some. **Sam to put some notes on the PR about TAMSCon discussion**
-- Decision Principles #172: needs wider review, but no significant objections to date
-- Role Naming Convention #173: good discussion inside BBC R&D - need to get more input from internal stakeholder, will then update the ADR with a bit more detail to make a decision
+- [Profiles #130](https://github.com/bbc/tams/pull/130): has generated some work for John. Needs to have a chat with Dan about greedy match, and then make corresponding changes after decision at TAMSCon
+- [Init Segments #167](https://github.com/bbc/tams/pull/167): good discussion at TAMSCon, need to write up new option, and reject some. **Sam to put some notes on the PR about TAMSCon discussion**
+- [Decision Principles #172](https://github.com/bbc/tams/pull/172): needs wider review, but no significant objections to date
+- [Role Naming Convention #173](https://github.com/bbc/tams/pull/173): good discussion inside BBC R&D - need to get more input from internal stakeholder, will then update the ADR with a bit more detail to make a decision
   - JB: It's probably the right place to put the virtual track number for an NLE to understand - we should have a think about that one
   - RW: Have a first turn to write up where we got to and talk to internal team, and then we have that discussion more widely
-- Integrity models #176: waiting on James back from leave
-- Flow examples #177: needs review
-- Remaining count/offset references #180: needs review
+- [Integrity models #176](https://github.com/bbc/tams/pull/176): waiting on James back from leave
+- [Flow examples #177](https://github.com/bbc/tams/pull/177): needs review
+- [Remaining count/offset references #180](https://github.com/bbc/tams/pull/180): needs review
 
 ## Project Planning
 Sam gave a demo of the project planning board
