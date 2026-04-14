@@ -13,6 +13,65 @@
 ## Topic
 -->
 
+# 2026-04-14
+
+*Attendees: Sam Mesterton-Gibbons (Chair), James Sandford, Richard Lynton-Evans, James Elliott, Glenn Skare Pedersen, Chris Swan, John Biltcliffe*
+
+## Agenda
+* Review the project board
+* Welcome new members
+* Look at open/blocked PRs
+* Progress of governance process
+* AOB
+
+## Review the project board
+SMG: It's not built yet - next time!
+
+## Welcome New Members
+Welcome to James and Glenn! This will shortly be announced on Slack (ed: it has now been shared on Slack) followed by a blog post and updates to the GitHub documentation.
+
+Will set TSC meetings for Friday afternoons from the start of May onwards
+
+## Open PRs
+- [Flow Profiles #130](https://github.com/bbc/tams/pull/130): will continue discussions about greedy match implementation - there's generally some tidyup to do on that PR
+  - JB: Hoping to spend a bit of time on that on the way to NAB
+- [fMP4 #167](https://github.com/bbc/tams/pull/167): We discussed this at TAMSCon - ADR updated since
+  - New option to embed init segments in each segment instead, although it isn't clear that actually works in fMP4. James has an internal ticket to do some experimentation and see if any options can be eliminated
+  - There's a little bit of chasing on this because there's community interest
+  - If this use of fMP4 is so nonstandard it makes it difficult to implement in it's own right, maybe we shouldn't support it. We're not at the point to make that call yet though.
+- [Decision Principles #172](https://github.com/bbc/tams/pull/172): Sam would appreciate a little bit more review on this as a sense check. If it's wrong later we can change it, but at the moment it's mostly Sam's (and a bit James S/John B's) views
+- [Role Naming Convention #173](https://github.com/bbc/tams/pull/173) - see below for a longer discussion
+- [Integrity Models #176](https://github.com/bbc/tams/pull/176): BBC Archive Tech like having checksums for content. PR proposes how you might do that (in a non-breaking way) with an extended exploration about why you might not need to consider it. Now entering final review - wider consideration appreciated.
+- [Diverse Flow Examples #177](https://github.com/bbc/tams/pull/177): Needs trivial rework before merge
+
+### Roles
+- SMG: Sam has some writeup to do
+- JB: There's some work on multi-audio tracks - e.g. having 8x audio tracks for a piece of content, where the `role` ends up being `audio_1` or `audio_2` etc. There's a piece to think about on that too
+  - Multi-video is likely to be a thing we need to think about too
+- RLE: Should we evaluate the list of all the things that should go in there based on prior art - not a controlled vocab but we might be able to pull stuff from other place
+  - In some ways this is what AppNote 20 is (draft in PR) but that's not very complete and should be expanded a bit
+- JS: Would be useful to explore what _shouldn't_ be in this parameter
+- JB: Some things are properties of the Flow and should probably be elsewhere. But maybe some things should ripple up/duplicate up so you can see some of them, making the API easier to use
+  - JB: Or should there be another way to ask that question and get the whole Flow metadata collection
+  - GSP: We should consider how we can reduce the number of API calls in this to get the info you need
+- GSP: There may also be data tracks, and some of them are used quite a lot - e.g. SCTE markers or ID3 tracks
+- JE: Some of the purpose names in the AppNote 20 draft sit within the role of a MAM, because they describe what is in the content. Applying "TAMS is not a MAM", should we be capturing that at all?
+  - SMG: Have to strike a practical vs principle balance here, but yes, agree
+- JS: Some of this info exists in the Flow metadata, but `role` exists because otherwise it's a blank list of Flow IDs without any extra info. We could improve that to not be a blank list of IDs - expose the Flow metadata in the listing instead, or add some query params to do `/flows?format=<snip URN>:audio&collected_by=<parentID>`
+  - But that might be a breaking change to the collection objects, which should come with a high bar
+- RLE: We should have a big matrix with all the things we might want to store and a recommendation as to where
+- GSP: A player has to be able to find the information it needs more generally - e.g. "is this live now"
+  - JS: We also have "tidy the tag listing" up as well
+  - JB: Also filtering for top-level sources and sort by are in the list of odds and ends
+
+## Governance Update
+Sam, Rob W and a few other BBC folk have done some background research into "host organisations", which is now being written up and will be shared and published when that's finished.
+
+## Comms
+We discussed the need for a less ad-hoc approach to comms, and managing things like the TAMS presence on LinkedIn.
+- Chris S will discuss control of the LinkedIn page with the current admins, and maybe rework who can post "as TAMS"
+- James E volunteered to think about how to approach comms principles more generally
+
 # 2026-03-23
 
 *Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Dan J, Richard Lynton-Evans, Robert W*
