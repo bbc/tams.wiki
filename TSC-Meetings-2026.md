@@ -13,6 +13,69 @@
 ## Topic
 -->
 
+# 2026-05-01
+
+*Attendees: Sam Mesterton-Gibbons (Chair), John Biltcliffe, David A, James Elliott, James Sandford, Shaun H, Chris Swan*
+
+## Agenda
+* NAB Summary
+* Progress of governance process
+* Review the project board
+* Look at open/blocked PRs
+* AOB
+
+
+## NAB Summary
+* Overall a good show for TAMS: appeared on quite a lot of different stands throughout the show
+  * Active on several vendor stands, including the logo (first time we've seen logos at trade shows?)
+* Spoke to various vendors: people are actively coming to talk to them about it. Overall awareness is higher vs. last year where people had vaguely heard the name but didn't know too much of the detail
+  * Now we're getting more awareness, good reactions and more followups where people want to know more and get involved in practive
+* Number of new interested parties too, although the "we need a customer to ask" effect remains
+* Lots of news, and US news organisations interested. Overall news remains low-hanging-fruit, although some sport interest is starting to come through
+* Name-checked a few times by Devoncroft, from some expected and unexpected parties
+  * Major news organisation interested in including TAMS in future facing news workflows
+  * And other industry groups in their post-show: e.g. mentions from DPP, TVBEurope
+* Overall a step forward, even from IBC 2025
+
+## Governance and Host Organisations
+
+* Sam and team carried out some desk research on possible host organisations: a fuller summary will be written up
+  * Looked at Academy Software Foundation, Alliance for Open Media, Cloud Native Computing Foundation, Joint Development Foundation, Linux Foundation.
+  * Considered what is involved in hosting a project, how governance works and the shape of the community in each case.
+  * Conclusion is that all of the organisations considered eventually lead back to the Linux Foundation
+  * Directly under the Linux Foundation is the most lightweight of the options, but also brings the least common community and structure, compared to some of the others
+  * JDF is specifically intended for open specifications, but it's not yet clear whether that is appropriate for where TAMS is today.
+  * Need to use this understanding to shape conversations and decision making now.
+* John and Chris met with some folks from ASWF and got more of an introduction and background on TAMS
+  * Keen to talk, and talk through the pros and cons of going with ASWF vs Linux Foundation
+* **Action**: Chris will follow up and try and book in a session to discuss further - will figure out slots based on collective availability
+* James S has provisionally registered a GitHub org, just in case we decided a path that caused us to have our own organisation was the correct one
+* Should we talk to the Linux Foundation? 
+  * Yes. **Action**: Sam to talk to internal BBC contact and set up a session
+  * We should also have a discussion about JDF as an option there
+* We should more firmly spell out the criteria and score the various possible organisations
+  * This is probably an ADR. But one that we discuss as a group before publication?
+  * **Action**: Sam volunteers to write an ADR, but given the non-technical nature of this decision, will share with the TSC first
+
+## Project Board and PRs
+Went through and demonstrated board, looked at open discussion items.
+
+- [#186](https://github.com/bbc/tams/pull/186): JS did some Git archaeology to figure out why it is that way and didn't get anywhere, which suggests it's a mistake. Will update and merge
+- [#191 discussed inline](https://github.com/bbc/tams/issues/191#issuecomment-4359717174)
+- [#190 discussed inline](https://github.com/bbc/tams/issues/190#issuecomment-4359728004)
+- [#183 discussed inline](https://github.com/bbc/tams/pull/183#issuecomment-4359737571)
+
+## TAMS Community Call
+* Need to get the next one in the diary: likely a post-NAB wrapup and general updates - the Weds/Thurs 4PM slot in the middle of May
+* Let's split "who makes the call" and who runs and hosts it
+* Will start a thread in the TSC Slack channel
+
+## TAMS and time-based metadata
+JB pulling together a small group of the people known to be playing in that space to do a first knowledge sharing event. Several people were interested in being involved in this - something will get set up
+
+## Releases
+JS points out we need to do a release. Will discuss next time.
+
 # 2026-04-14
 
 *Attendees: Sam Mesterton-Gibbons (Chair), James Sandford, Richard Lynton-Evans, James Elliott, Glenn Skare Pedersen, Chris Swan, John Biltcliffe*
