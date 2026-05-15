@@ -13,6 +13,57 @@
 ## Topic
 -->
 
+# 2026-05-15
+
+*Attendees: Sam Mesterton-Gibbons (chair), James Sandford, Richard Lynton-Evans, Chris Swan, James Elliott, Shaun H*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* AOB
+
+## MPTS Updates
+* Various TAMS panels at MPTS this week - generally lots of people enthusing about the benefits of TAMS
+* Some discussion of how TAMS reduces storage footprint and is more cost effective than other approaches
+  * There is work to do to rigorously prove this, however organisations that deploy TAMS are sharing impressive savings
+
+## Project Board and PRs
+* [#193 Integrity Models](https://github.com/bbc/tams/issues/193#issuecomment-4460286081): James summarised how this came about and the discussion with BBC AT&S, and the material covered in the AppNote. Ready to merge
+  * Some discussion on how you can in some circumstances store checksums in tags (see ADR/AppNote in that PR) - similar thinking applies more generally where you manage data
+* [#191 Transcode Architecture](https://github.com/bbc/tams/issues/191#issuecomment-4460394368): James summarised what is in these two PRs. Some discussion on terminology and scope
+* [#194 fMP4 Init Segments](https://github.com/bbc/tams/issues/194#issuecomment-4460484921): See notes on Issue
+* [#173 Role Names](https://github.com/bbc/tams/issues/188#issuecomment-4461224501): See notes on Issue
+
+## Governance
+ADR on host organisations drafted, being summary reviewed by TSC before being shared as a public draft, but there are a few tweaks to make before that happens.
+
+- Still trying to set up to talk to ASWF - will keep trying to arrange
+- SMG will speak to internal BBC contacts about who to speak to at the Linux Foundation
+
+- JE: Should we work out the values of TAMS, what it is and who we are, and do some kind of SWOT analysis?
+  - CS: Do the values fall out of decision making principles?
+  - SMG: Yes, the decision making principles are a good first pass. We should review, and change as we think we need to
+  - We'll set a session, but possibly defer for availability until ~June. SMG to put an Issue in so we remember
+
+## Release
+JS: We haven't had a release for a while, and should make one. Will post list of changes, but for the most part it's docs and appnotes since the last release of v8.0 in October 2025.
+- If `label` is not set it returns a 404, which is inconsistent with the rest of the API (that would return an empty response)
+- Signalling timeouts of URLs has been made more explicit.
+
+There are a number of PRs in flight as discussed today.
+
+There's also a couple of roadmap items (which will eventually become Issues):
+- Webhooks are missing `object_timerange` 
+- Sorting Flow/Source listings (this is [#189](https://github.com/bbc/tams/issues/189))
+- Permissions on storage backends
+- Better calling out where key implementation details are in descriptions
+- Use of `default` in API specs, because the underlying tooling bugs are likely fixed
+- Tidy up uses of regexes and types: some of our strings are excessively permissive in regexes compared to their descriptions
+- AppNote on Flows where technical parameters change
+
+Planning to make a release in the next few weeks - around the end of May.
+
 # 2026-05-01
 
 *Attendees: Sam Mesterton-Gibbons (Chair), John Biltcliffe, David A, James Elliott, James Sandford, Shaun H, Chris Swan*
