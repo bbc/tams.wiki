@@ -13,6 +13,72 @@
 ## Topic
 -->
 
+# 2026-05-29
+
+*Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Glenn Skare Pedersen, James Sandford, James Elliott, Dan J, Thomas P, Georgina S, John Biltcliffe*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* AOB
+
+## fMP4 init_segments
+See inline discussion: https://github.com/bbc/tams/issues/194#issuecomment-4575861886
+
+## Discussion items
+- Bug reports on the spec: webhooks are missing `responses`, which is triaged for fixing [#200](https://github.com/bbc/tams/issues/200)
+- Discussed duplicate model names issue [#201](https://github.com/bbc/tams/issues/201) - now triaged into backlog
+- JS has put in tickets for all remaining work in the BBC R&D Jira on the TAMS spec. These are [#203](https://github.com/bbc/tams/issues/203), [#204](https://github.com/bbc/tams/issues/204), [#206](https://github.com/bbc/tams/issues/206), [#207](https://github.com/bbc/tams/issues/207), [#208](https://github.com/bbc/tams/issues/208) and [#209](https://github.com/bbc/tams/issues/209)  . Now added to main backlog
+
+## Open PRs
+- [Transcode Architectures](https://github.com/bbc/tams/issues/191#issuecomment-4575947051) - ready to merge. Will flag at community call 
+- [Collected By](https://github.com/bbc/tams/pull/183): Needs a matching Issue. Next step is to implement spec change
+
+## Community Call
+Where we talk about PRs: it's a call-to-action to discuss on the PRs ahead of merging
+
+More generally we have an agenda for Weds 3rd.
+
+## Partners on Website
+JB: We talked a while ago about getting a list of partners on the https://timeaddressablemediastore.org/ website or generally the shape of the community - JB has built a demo page exploring what this might look like
+
+- Some questions about when you split between cards or not - e.g. some vendors might have multiple small capabilities that fall into separate cards or don't
+  - Possibly one deployment/application = one card, but we're not sure on how to do this yet
+
+- Plan to do a call for content at Community Call to get logos and descriptions
+
+- RLE: What's the bar at which people are able to add things?
+  - JB: We need to have a think about that - probably there is some level at which something is worth including/someone we've talked to/generally not a free for all. But we need to come up with some guidance.
+  - JS: May need to manage down the number of entries in this list: e.g. lots of small tools from a company might not warrant 10s of cards
+
+- JE: Might be good to have some guidance around the graphics - for example about use of logos: would be better if the graphic represented the product or project rather than the company logo
+  - Could have a smaller company logo next to their name, or a screenshot, or a diagram
+  - JS: Definitely prefer some sort of representative image
+
+- JS: Might be easier to consider the bar at which things get added depending on when they pass the validation suite...when we've built the validation suite
+
+- RLE: Initial stab at some guidelines:
+> - Usable implementation at the point that the card is made available - i.e. not aspirational  
+> - Solution works directly with the TAMS API  
+> - There's a link to a product page/github repo  
+> - Provide us with a usable graphic (in an aspect ratio that looks good in the space)!  
+
+## TAMS Release
+TAMS v8.1 released this week - see https://github.com/bbc/tams/releases/tag/8.1
+
+Expect next release to come much sooner, because we're working on more features and spec changes rather than just appnotes
+
+JB: We should post on the blog and LinkedIn
+SMG: Yes. Will draft
+JS: Release notes describe changes that may be required
+
+## AOB
+- The proposed approach of putting checksums into headers in [#193](https://github.com/bbc/tams/issues/193) doesn't actually work in S3 presigned URLs: you have to know the checksum at the time of creating the URL
+  - It's not clear whether this is unique to S3, or true of most cloud object stores
+  - We need to think about how this changes the appnote/guidance: currently that is a "SHOULD" but we could improve it a bit
+  - Will open an Issue to work on this
+
 # 2026-05-15
 
 *Attendees: Sam Mesterton-Gibbons (chair), James Sandford, Richard Lynton-Evans, Chris Swan, James Elliott, Shaun H*
