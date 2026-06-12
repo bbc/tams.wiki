@@ -13,6 +13,68 @@
 ## Topic
 -->
 
+# 2026-06-12
+
+*Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Glenn Skare Pedersen, Georgina S, Leila H, James Sandford, Chris Swan, Rhys S-K, David A, John Biltcliffe*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* Partners on Website
+* AOB
+
+## Discussion Items
+- [#188 Role Names](https://github.com/bbc/tams/issues/188): Thorny issue is audio channel mapping: expect updates in the next week or so: have some sessions with BBC teams to think about it
+- [#204 Flow Generation Description](https://github.com/bbc/tams/issues/204): Wording improved, now merged
+- [#209 Permissions on Storage Backends](https://github.com/bbc/tams/issues/209): Now triaged into backlog
+- [#213 Checksum Implementations](https://github.com/bbc/tams/issues/213): see [inline comments](https://github.com/bbc/tams/issues/213#issuecomment-4691799786)
+- [#194 Init Segments](https://github.com/bbc/tams/issues/194): see [inline comments](https://github.com/bbc/tams/issues/194#issuecomment-4691881817)
+
+Also [#191 Transform](https://github.com/bbc/tams/issues/191) 
+
+## Governance
+Had a session with Academy Software Foundation a few weeks ago: useful and effective conversation.
+
+### Academy Software Foundation
+One of our considerations for which organisation to go with is losing/moving our community (and the cost of movement). Interesting development from this is we wouldn't necessarily be leaving our community, but joining another one (possibly very directly - e.g. merging Slack spaces together). It would be a bit of a change though: e.g. ASWF Slack is channel-per-project and perhaps not as chatty as we are on average.
+
+There is clear appetite to expand the ASWF beyond it's original film/VFX remit. There is a discussion to have as to whether that is the right thing for us to be involved in. There's also a consideration as to whether this is the equivalent for TV/broadcast, or whether there's another space.
+
+Looking at the other projects in ASWF, some of them are well aligned with us: e.g. OpenTimelineIO. Working together could be beneficial to us connecting with other parts of production workflows.
+
+There are ASWF events annually: this could be a useful route to running events like TAMSCon every year without the massive overhead someone otherwise has to take on.
+
+### Next Steps
+Have a discussion with Linux Foundation later today. Will pull together a session to further discuss options in the coming weeks, specifically on this topic.
+
+We originally said that the TAMS repo would move to a different governing organisation by IBC: that's still the aim.
+
+## Partners on Website
+We discussed last time putting a directory of tools and capabilities on https://timeaddressablemediastore.org/ - there's a draft that's been put together (and the feedback from last time has been taken on: images are now of products rather than logos).
+
+JB discussed how we now need to collect descriptions, images and logos once we're happy with the shape and style. Will need to put together some requirements about what's required, e.g. images.
+
+On the requirements to be on the page, broadly it has to be something that exists that could be made use of, not a future project.
+
+## Logos
+CS: Still playing with it. Need to keep playing with it
+JB: Would like to put a brand kit on the website too: bits and pieces of logos and descriptions are appearing in places, it would be better if that was consistent. Logo, colour scheme, general consistent guidance
+
+## Recommended Formats
+DA: It would be useful to have some common formats or recommended use cases for interoperability testing
+JS: We had some discussion on that in the context of profiles: that we'd provide a small number of "standard profiles" that have a strong global identity (but that you can have your own "house format"). 
+SMG: Would be useful to have some suggested profiles: could start an Issue and share that with the community
+
+JB: More generally there's an interesting question about essence validation and whether the e.g h.264 inside a Flow is correct and functional
+DA: Lots to validate, so we might not be able to cover all of it
+
+## IBC
+Discussions are starting to happen about TAMS at IBC among the various organisations/vendors/users. If interested, speak to John B or Chris S who have a fairly wide view of the ecosystem.
+
+JS: Might be interesting to share the message that now TAMS is being deployed for real: compare to 2025 where we were seeing products coming to market, since then we're seeing real deployments.
+JB: Very useful to get writeups on this from the people involved
+
 # 2026-05-29
 
 *Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Glenn Skare Pedersen, James Sandford, James Elliott, Dan J, Thomas P, Georgina S, John Biltcliffe*
