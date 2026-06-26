@@ -13,6 +13,56 @@
 ## Topic
 -->
 
+# 2026-06-26
+
+*Attendees: Sam Mesterton-Gibbons (chair), Shaun H, Leila H, John Biltcliffe, James Sandford, Dan J*  
+*Apologies: Chris Swan*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* AOB
+
+## Discussion Items
+* [#188 Role Names](https://github.com/bbc/tams/issues/188): See [inline comment](https://github.com/bbc/tams/issues/188#issuecomment-4810492649)
+* [#190 Flow Profiles](https://github.com/bbc/tams/issues/190): See [inline comment](https://github.com/bbc/tams/issues/190#issuecomment-4810106171)
+* [#214 Sources Collected By](https://github.com/bbc/tams/issues/214): See [inline comment](https://github.com/bbc/tams/issues/214#issuecomment-4810113580)
+* [#217 Mismatched Docs/Diagrams](https://github.com/bbc/tams/issues/217): Bugfix made, ready to merge once review finished
+* [#219 Segments not in time order](https://github.com/bbc/tams/issues/219): Triaged for fix
+* [#220 Include original segment example](https://github.com/bbc/tams/issues/220): Triaged for improvement
+* [#131 `tag.{name}` in OpenAPI](https://github.com/bbc/tams/issues/131): See [inline comment](https://github.com/bbc/tams/issues/131)
+
+## PR Statuses
+* [#167 Init Segments](https://github.com/bbc/tams/pull/167) ([issue](https://github.com/bbc/tams/issues/194)): See [inline comment](https://github.com/bbc/tams/issues/194#issuecomment-4810223521)
+* [#215 Include Object Timerange](https://github.com/bbc/tams/pull/215) ([issue](https://github.com/bbc/tams/issues/203)): Trivial change, will merge
+
+## Governance
+SMG: We've spoken to ASWF and Linux Foundation various times, and have some questions to push back.
+
+SMG: Plan is for the TSC to meet and discuss and try to make a decision and proposal, to publish that to the community and then create space for discussion, then hold a vote as a TSC on our approach
+
+JE: Want to push back a little on this process. Would prefer we are clearer or what we're voting on. There are still concerns and unanswered questions about exactly which way to go, and the process/analysis/writeup is all still a bit too limited. Don't want to give the impression we came together and made a foregone conclusion (that doesn't seem to be the case, but we should be clear).
+
+_after some discussion on timeline_
+SMG: The only timeline pressure here is that we said at the beginning we were going to have chosen a host org by IBC 2026.
+JE: By starting and doing some of the work, we could probably go back to the community that we couldn't do it by the planned deadline: the fact that we've done the work and have clear reasons to delay satisfies the deadline's intent, which was that we don't sit on it forever.
+JB: Agreed: more important to get it right than hit an arbitrary deadline
+
+## AOB
+SH: Some questions in chat
+SMG: Will follow up
+
+SH: Noticed that `format` isn't required in Flow Core, but is required in most of the types. Noted that there is an error message for it in some cases. Will write up.
+
+DA: Have been testing 500x writers on 4sec chunks hitting our TAMS (5x Flows each for 2500 Flows) - generally running perf testing on own pipeline. Would be happy to explore that with other store implementations to characterise performance.
+DA: Will publish some numbers and articles on that soon too
+
+SH: Have fixed openAPI generator problems
+
+_General discussion on weather and World Cup_
+GKP: It's nice in Norway. Hoping we beat France tonight
+
 # 2026-06-12
 
 *Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Glenn Skare Pedersen, Georgina S, Leila H, James Sandford, Chris Swan, Rhys S-K, David A, John Biltcliffe*
