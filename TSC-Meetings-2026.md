@@ -12,6 +12,68 @@
 
 ## Topic
 -->
+# 2026-07-10
+*Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Robin F, Glenn Skare Pedersen, James Sandford, James Elliott*  
+*Apologies: John Biltcliffe, Chris Swan*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Work ahead of IBC
+* Progress of governance process
+* AOB
+
+## Project Board and PRs
+- [#219 Segments not in time order](https://github.com/bbc/tams/issues/219#issuecomment-4935887896): Now merged
+- [#131 Tag name parameters validity](https://github.com/bbc/tams/issues/131#issuecomment-4935901799): Will defer changing how we approach this until it becomes more widely supported and then use a newer version of OpenAPI spec
+- [#188 Roles](https://github.com/bbc/tams/issues/188#issuecomment-4935956426): New PR open for review
+- [#221 Unsigned S3 URIs](https://github.com/bbc/tams/issues/221#issuecomment-4935999091): PR discussed - comments welcome 
+- [#189 Sorting Flow/Source listings](https://github.com/bbc/tams/issues/189#issuecomment-4936030082): Draft ADR published: comments and preferences requested
+
+## Work for IBC
+Discussion on what work we'd like to land ahead of IBC: either for a release we make at the time of IBC or just before, or for a release we make far enough in advance for implementations to land.
+
+Current "in progress" tickets expected to land ahead of IBC
+- [#188 Role names](https://github.com/bbc/tams/issues/188)
+- [#214 Source collected by](https://github.com/bbc/tams/issues/214)
+- [#190 Flow Profiles](https://github.com/bbc/tams/issues/190)
+- [#221 Unsigned upload URLs](https://github.com/bbc/tams/issues/221)
+- [#189 Sorting Flow/Source listings](https://github.com/bbc/tams/issues/189)
+
+In addition we could probably do the two remaining spec changes which are:
+- [#206 Review tags for elevation to core spec](https://github.com/bbc/tams/issues/206)
+- [#209 Support permissions on storage backends](https://github.com/bbc/tams/issues/209)
+
+In order to make a release in early August after a 2 week TSC review hold we need to land PRs in the next two weeks. James thinks that's doable.
+
+### Discussion
+SMG: Should we land this ahead of IBC (and expect implementations to come up to date) or during/after IBC so that pressure backs off?  
+GSP: Being up to spec is high-priority, but the run up to IBC is a busy time  
+JS: Note that all of this is non-breaking changes from a client's perspective  
+SMG: So it matters for the store implementers: need to understand how this feels for the people who own a store implementation  
+RLE: Not sure how significant it is: people can say "we support 8.1, and will support 8.2 in October or so". Also do we want to show off any significant addition at IBC?  
+SMG: fMP4 is arguably the big one that comes in v8.2. Unclear how much support will be present in time for IBC. Flow Profiles might be the other big one  
+RF: It tends to be a long-ish process anyway from a capability to flow from the spec to actual customer implementation  
+RLE: Being clear when the fMP4 support lands is valuable to allow vendors to say "it's coming in Q2" or similar because it's all in their control after that  
+JS: Also C2PA support probably comes in v8.2 (if the AppNote gets written in time)
+
+Conclusion: We will release v8.2 on or about the TSC meeting of 7th August. It will definitely contain fMP4 and everything currently merged in `main`, and should contain the current In Progress/In Review tickets too.
+
+## Governance update
+TSC have wrapped up their discussions and are putting together a proposal for the future governance of TAMS.
+
+1. Throughout July we'll build out the proposal among the TSC, which will consist of:
+    1. Review of ADR0046: confirm that is the right direction and that we can do detailed analysis based on its conclusion
+    2. Detailed analysis of the options in various forms
+    3. Summarising our thinking and conclusions
+2. Proposal is circulated to TAMS community and comments invited. A date for a vote is set (will be during a future TSC meeting)
+3. At that meeting: discussion opened on the proposal and whether to accept it, or to reconsider
+4. A vote is called of the TSC members on whether to proceed or reconsider
+
+## AOB
+JS: Should #206 and #209 move to the top of the backlog as the remaining technical changes?  
+SMG: Yes.
+
 
 # 2026-06-26
 
@@ -45,8 +107,8 @@ SMG: Plan is for the TSC to meet and discuss and try to make a decision and prop
 JE: Want to push back a little on this process. Would prefer we are clearer or what we're voting on. There are still concerns and unanswered questions about exactly which way to go, and the process/analysis/writeup is all still a bit too limited. Don't want to give the impression we came together and made a foregone conclusion (that doesn't seem to be the case, but we should be clear).
 
 _after some discussion on timeline_
-SMG: The only timeline pressure here is that we said at the beginning we were going to have chosen a host org by IBC 2026.
-JE: By starting and doing some of the work, we could probably go back to the community that we couldn't do it by the planned deadline: the fact that we've done the work and have clear reasons to delay satisfies the deadline's intent, which was that we don't sit on it forever.
+SMG: The only timeline pressure here is that we said at the beginning we were going to have chosen a host org by IBC 2026.  
+JE: By starting and doing some of the work, we could probably go back to the community that we couldn't do it by the planned deadline: the fact that we've done the work and have clear reasons to delay satisfies the deadline's intent, which was that we don't sit on it forever.  
 JB: Agreed: more important to get it right than hit an arbitrary deadline
 
 ## AOB
