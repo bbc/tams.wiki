@@ -12,6 +12,50 @@
 
 ## Topic
 -->
+# 2026-07-24
+
+*Attendees: Sam Mesterton-Gibbons (chair), Glenn Skare Pedersen, Richard Lynton-Evans, James Elliott, John Biltcliffe, Chris Swan, Dan J, James Sandford, David A, Leila H, Shaun H*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* AOB
+
+## Project Board and PRs
+- [#206 Review Tags for elevation to core spec](https://github.com/bbc/tams/issues/206#issuecomment-5070475486): Review complete, ready to merge  
+- [#226 Audio channel mapping](https://github.com/bbc/tams/issues/226): New, ready for triage  
+- [#231 Authz changes in proxy example](https://github.com/bbc/tams/issues/231#issuecomment-5070496119): Draft PR to align examples with spec, no rush  
+- [#190 Flow Profiles](https://github.com/bbc/tams/issues/190#issuecomment-5070521619): Ready to merge next time, subject to final comments 
+- [#236 Be clearer about setting bitrate fields](https://github.com/bbc/tams/issues/236): Came out of Flow profiles, ready for triage  
+- [#232 Tenancy and isolation](): Waiting for Akshay to come back with more thoughts following some reading  
+- [#233 S3 Key Sharding](https://github.com/bbc/tams/issues/233#issuecomment-5070568003): Need to figure out if we want to make any generic recommendations
+- [#228 Deleted async Flows read only](https://github.com/bbc/tams/issues/228): Good discussion on the ticket - actual issue is inconsistency in the docs, lead to...  
+- [#234 Inconsistency in documentation around Flow DELETE](https://github.com/bbc/tams/issues/234): Needs triage  
+- [#235 Decide approach to diagrams](https://github.com/bbc/tams/issues/235#issuecomment-5070630668): New, ready for triage  
+- [#214 Source collected by](https://github.com/bbc/tams/issues/214#issuecomment-5070693663): Will add missing field  
+
+## Governance progress
+SMG: Finished discussions, now putting proposal together  
+JE: Set out to turn the research notes into something we could publish. Noted in the course of it we said we'd decide a host organisation _and_ set out an open source strategy. We've clearly addressed the first bit, the second not so much, so I put something together  
+JE: _Ran us through proposed strategy_  
+JE: Shared a plan around that research process (_there were nice diagrams, which will be shared later_)  
+JE: There are some limitations in that research, which produce some questions we should go away and answer an then review  
+CS: We originally discussed a timeline where we make a decision ahead of IBC - would be good to try and meet that. Not sure we'll be able to land that on fortnightly calls  
+RLE: Having done some reading around the funded/unfunded piece it is complex, and I'd like to make sure we understand what our options are and which options we propose that we tick  
+JB: If we're going to put something out about a decision, do we need to have spoken to that organisation and got some tacit agreement too? So we need to propose, decide, get agreement, etc.  
+JE: Do we collectively feel we have enough information to make that decision. There is some time pressure, but we shouldn't let that overtake the need to make the right decision  
+JS: Two sides: what's the right decision for the BBC in terms of ceding control of this project, and what is the right decision for the community as a whole? In terms of risk comfort, we're reasonably comfortable with the initial proposal, and think we understand enough to make that choice. But I'm not against having more information  
+SMG: Should we publish remaining analysis and review (e.g. the SWOT table) and then resolve the gaps in our pieces of work?  
+RLE: JE's work is backwards-compatible, so we should make use of that. And then make sure we understand the options that we're ticking.  
+JS: Is there something in our collective/some of our heads not written down? Do we need to capture it better?  
+SMG: Suspect this is only in meeting notes from our 2nd LF meeting: we should pull that out.  
+SMG volunteers to pull that out, JE will tidy up by next Friday  
+SMG: Will also publish our SWOT analysis shortly  
+
+## AOB
+
+
 # 2026-07-10
 *Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, Robin F, Glenn Skare Pedersen, James Sandford, James Elliott*  
 *Apologies: John Biltcliffe, Chris Swan*
