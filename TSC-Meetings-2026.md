@@ -12,6 +12,71 @@
 
 ## Topic
 -->
+# 2026-08-07
+
+*Attendees: Sam Mesterton-Gibbons, James Sandford, Glenn Skare Pedersen, John Biltcliffe, Dan J, Georgina S, Leila H, Chris Swan, Shaun H*
+
+## Agenda
+* Review the project board
+* Look at open/blocked PRs
+* Progress of governance process
+* Pre-IBC prep work
+* AOB
+
+## Project Board
+- [#190 Profiles](https://github.com/bbc/tams/issues/190#issuecomment-5217762066): Ready to merge - merged during meeting
+- [#237 Tag endpoints missing list types](https://github.com/bbc/tams/issues/237): Bug fixed, PR ready to merge
+- [#188 Roles](https://github.com/bbc/tams/issues/188#issuecomment-5218530335): See [issue comment](https://github.com/bbc/tams/issues/188#issuecomment-5218530335)
+- [#214 Source collected by](https://github.com/bbc/tams/issues/214#issuecomment-5217888262): See [issue comment](https://github.com/bbc/tams/issues/214#issuecomment-5217888262)
+- Various other things are ready to merge ahead of release next week
+
+Will cut a release next week - hopefully early next week once the awaiting PRs have merged. JS will write a changelog.
+
+## Governance
+SMG: [#211](https://github.com/bbc/tams/pull/211/) updated with complete SWOT table, new option about funded Linux Foundation to make the distinction clear, and detailed research. TSC has been sent some final decision wording to review so we can share early next week.  
+SMG: That moves our timeline a bit: discuss next time, vote on 4th September, decide.  
+JS: Could put a special in? Although if it's clear next time, we decide next time.  
+CS: Not sure how much engagement we'll get, but good to let people have their say. Also need to consider asking the relevant org if they're happy?  
+SMG: We have an invitation from LF to come talk to us on this topic. Do we want to take them up on that for next time?  
+JB: Risks derailing the community discussion  
+JB: Suggest LF session out of sync, then we discuss with the community as planned.  
+SMG: Ok, let's do that. Then we publish next week, discuss on 21st, vote either on 21st (if no feedback) or 4th. Need to confirm that with other TSC members prior to publication.  
+
+## IBC Prep
+JB: Collecting sessions of interest for IBC from various partners. Will start chasing closer to the time if we don't get people I know should be in there.
+
+## Branding
+CS offers to do a show and tell on branding work  
+JB: Have also bought tams.org after a bit of work. Now need to work out how to use that and the brnading together.  
+
+CS: Demonstrated some AI-assisted brand identity documentation  
+SMG: Any objections to moving ahead with this branding and sharing it for IBC?  
+_No objections were raised_  
+
+SMG: Will invite objections from absent TSC members, but would be nice to share that for IBC  
+CS: Will extract the relevant parts of the brand kit ahead of IBC  
+JB: Will likely create a brand page on the website
+
+JS: Do we need some guidance on when you can and can't use this?  
+SMG: Could have a certification scheme later  
+JB: Ok, so we put just the main lockups and not a built on/powered by  
+SMG: And then we put this on tams.org when it launches  
+JB: Yes - might build it there and then transition the old website to point to the new  
+JB: Also working on some more interactive guides for working on TAMS which will eventually appear on the public website too: designed to be both human readable and scrapable  
+_New guides were demonstrated, and are very nice_  
+
+GSP: Partner page? Can we share that ahead of IBC?  
+JB: Robin was going to do a table to capture the data - who is where at IBC is easy because it's all text, whereas this is logos and images. Need a process - will chase. Will try to get it done in time.  
+
+## AOB
+JS: Following merging of the init segment support a little while ago, I got on to the person thinking about C2PA live appnote updates: he's working on it, although will chase a little bit. Hoping to have a draft PR ahead of IBC.
+
+SMG: Anyone know anything about https://tams.media/ ?  
+_Nobody does. References to PHRAME in a few places but not much more_  
+JS: Concerned that this overlaps with the existing TAMS website, and dilutes the message. We'd prefer to consolidate than diverge our community.  
+
+CS: Considering a TAMS interop in October in Salford - hopefully we can confirm that and start to socialise.  
+
 # 2026-07-24
 
 *Attendees: Sam Mesterton-Gibbons (chair), Glenn Skare Pedersen, Richard Lynton-Evans, James Elliott, John Biltcliffe, Chris Swan, Dan J, James Sandford, David A, Leila H, Shaun H*
