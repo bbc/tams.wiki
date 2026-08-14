@@ -4,9 +4,10 @@
 *Attendees:*
 
 ## Agenda
-* Review the project board
-* Look at open/blocked PRs
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
 * Progress of governance process
+* Wider industry engagement
+* Strategic review
 * AOB
 
 
