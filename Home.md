@@ -7,9 +7,10 @@ TSC meeting notes are captured in wiki pages based on the year the meeting took 
 
 # Agenda
 The standing agenda for TAMS TSC meetings:
-- Review the project board
-- Look at open/blocked PRs
+- Review the project board, look at open/blocked PRs and TAMS continuous improvement
 - Progress of governance process
+- Wider industry engagement
+- Strategic review
 - AOB
 
 # How TSC meetings work
