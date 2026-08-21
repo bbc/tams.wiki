@@ -13,6 +13,42 @@
 
 ## Topic
 -->
+# 2026-08-21
+
+*Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Leila H, James Elliott, Glenn Skare Pedersen*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+
+## Project Board
+- [#240 Container missing from multi-essence Flows](https://github.com/bbc/tams/issues/240) - Bug found after release due to schema refactoring, now repaired
+- [#239 Principles](https://github.com/bbc/tams/pull/239/) - awaiting review
+
+## Governance Discussion
+No feedback yet on proposal to go to Linux Foundation - it's summer holiday season!
+
+Vote remains set for Friday 4th Sept
+
+### Community Specification Licence
+The Linux Foundation suggested we take a look at https://github.com/CommunitySpecification/Community_Specification as an alternative to Apache 2.0 - some research (but no professional legal advice) suggests the stronger patent protections may be useful for a specification (as TAMS is) rather than a piece of software.
+
+However switching to it would mean relicencing (do-able) and also it's not a standard open source licence like Apache 2.0. Most large organisations retain a list of standard licences they can engage with and this isn't often one of them, so would require extensive legal review for everyone before they can start contributing.
+
+The strength of the associated patent protections are unclear: theoretically it may be possible to make a contribution to TAMS which escapes the patent grant in Apache 2.0, but for which an implementation is infringing. SMG is awaiting a followup discussion with an internal legal team.
+
+Additionally the overall novelty of TAMS is quite limited: it works well because it's open source and common foundation: the actual technology is an evolution of 20 years of prior art in various places, all rolled together under a common banner.
+
+## Website and Graphics
+JB is working on getting new website ready to go, and also sorting out the graphics in various places. Has made minor layout tweaks. Will put branding package on new website.
+
+## Wider industry engagement
+Plans for the TSC to catch up during IBC, for those who are there
+
 # 2026-08-07
 
 *Attendees: Sam Mesterton-Gibbons, James Sandford, Glenn Skare Pedersen, John Biltcliffe, Dan J, Georgina S, Leila H, Chris Swan, Shaun H*
