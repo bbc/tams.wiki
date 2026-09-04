@@ -13,6 +13,52 @@
 
 ## Topic
 -->
+# 2026-09-04
+
+*Attendees: Sam Mesterton-Gibbons (chair), Chris Swan, Glenn Skare Pedersen, James Elliott, James Sandford, Shaun H, Richard Lynton-Evans, Georgina S, David A, John Biltcliffe, Dan J*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+
+## Project Board Updates
+-[#242 Flow status endpoint](https://github.com/bbc/tams/issues/242): was discussed to go in to v8.2 and got missed in the process. Now Issue and PR exists to add it
+
+## Governance
+There was no further feedback on the governance proposal in [#211](https://github.com/bbc/tams/pull/211).
+
+The matter was put to a vote, which was unanimously carried.
+
+SMG will mark the ADR as Accepted and merge the PR, and put some comms on the TAMS Slack.
+
+BBC Legal will work their way through some draft paperwork that the Linux Foundation provided us, and begin the steps to move TAMS out of BBC ownership. SMG will update when progress is made on that front. SMG will also notify the Linux Foundation of our decision.
+
+## IBC
+JS: BBC R&D have been thinking about a Time Addressable Data Store (TADS) specification, which is currently in early alpha. That will likely be released as open source within the next week. Initially this will be a BBC R&D project under the BBC's GitHub. Once it is mature enough to deserve a place in the wider ecosystem, JS/SMG/et al will bring a discussion to the TSC about whether it becomes part of the TAMS ecosystem and what to do about governance models.
+
+JS: For now this isn't necessarily the right answer to what to do about time addressable data stores, but it is an answer, and gives a point to work around.
+
+JE: Has anybody lined up any meetings people talked about with anyone around governance? Might be an opportunity to line some up next week.  
+SMG: Going to get on to Brad and Willem next week - need an intro from Rob W.  
+JE: Will look into SMPTE.  
+
+JB: New branding is up, as is the new website at https://tams.org. The redirect from the old website isn't working, which JB is working on. There are cards and stickers at IBC - stop by the AWS stand.
+
+JB is also collating known TAMS demos and presentations to post on tams.org. We discussed some of these to try and make sure we've captured the ones we know about.
+
+## TAMS Content in other systems
+JB: There's a grey area in AppNote 0014 when you have a TAMS API with additional sections of path parameters between the domain and the TAMS API. For example if you have `tams://tams.example.org/my/awesome/tams/store/flows/<flowid>` is that allowed? Assume probably yes, but the appnote is quite vague.  
+SMG: Yes, the intention is that it works that way, but the documentation doesn't explain that very well.  
+JS: Came up in the TADS space. Question whether it's useful that you can use `https://` or `tams://` pseudo-protocol. Especially when referring to media that's in other systems.  
+RLE: This crosses over into LPX which has an adjacent problem in working out where the media is. Will watch this space.  
+JB: If we get AppNote 0014 updates, specs that start talking about this should be referred across to that master reference.  
+JB: Will put in an Issue.  
+
+
 # 2026-08-21
 
 *Attendees: Sam Mesterton-Gibbons (chair), John Biltcliffe, Leila H, James Elliott, Glenn Skare Pedersen*
