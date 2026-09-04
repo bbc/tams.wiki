@@ -26,7 +26,7 @@
 
 
 ## Project Board Updates
--[#242 Flow status endpoint](https://github.com/bbc/tams/issues/242): was discussed to go in to v8.2 and got missed in the process. Now Issue and PR exists to add it
+[#242 Flow status endpoint](https://github.com/bbc/tams/issues/242): was discussed to go in to v8.2 and got missed in the process. Now Issue and PR exists to add it
 
 ## Governance
 There was no further feedback on the governance proposal in [#211](https://github.com/bbc/tams/pull/211).
