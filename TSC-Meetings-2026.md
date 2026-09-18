@@ -13,6 +13,72 @@
 
 ## Topic
 -->
+# 2026-09-18
+
+*Attendees:Sam Mesterton-Gibbons (chair), David A, James Elliott, Shaun H, Richard Lynton-Evans, John Biltcliffe, Chris Swan, James Sandford. Apologies from Glenn Skare Pedersen*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+
+## Project Board
+- [#244 Full API paths in AppNote 0014](https://github.com/bbc/tams/issues/244): Triaged in
+- [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): See [inline comments](https://github.com/bbc/tams/issues/245#issuecomment-5730845187) - triaged in
+- [#242 Flow Status Endpoint](https://github.com/bbc/tams/pull/243#issuecomment-5730877186): Now awaiting review
+
+## Governance
+SMG: BBC internal legal team have reviewed the Linux Foundation formation paperwork and supported our conclusions (from 21st August) that we should stick with Apache 2.0. Now working on getting the paperwork signed, and will work out what needs to happen from the non-BBC contributors to TAMS. Will update again when there's more to share.
+
+## IBC Update
+- SMG: Lots of people had heard of TAMS across IBC! Lots of pin badges were worn.  
+- JB: Surprising number of audio people we saw with TAMS demos or implementations. Mostly spawned from the needs of visualised radio and might be an interesting space to see continuing to grow.  
+- JB: Also seeing similar effects elsewhere with other players who have customers starting to ask TAMS-shaped questions so they're developing solutions.  
+
+- JE: Asked a vendor about interoperability: "is it TAMS at the heart, or an interop piece". For the former, asking about access and authentication and the guidance we've put together. Generally because the storage of chunks of time relied on their existing model, they relied on that existing model. Got to talking about fine-grained authz, and a possible pre-signed URL approach. Posed a theoretical question about how this is solved in other OSS tools: e.g. things like AD explore this space.  
+- JS: Pre-signed URLs are allowed in the spec, but it doesn't really explain how to use them.  
+- SMG: Although the spec is sufficiently thin on this topic that I'm not sure it would be implementable  
+- JS: Although a client could probably figure out what to do with it from the spec, just there's no guidance on how to generate/validate it  
+- JB: Had some discussions with other vendors on this: need to see about having some discussions and generating some useful output for the community (but this is early days at the moment).  
+- JS: Need to explore how to handle off-spec auth as well: how do we provide enough info that a vendor can be confident in their chosen approach, without going too far into the weeds  
+- SMG: Think we can do this using some of the newer RFCs in OAuth et al. There's an interesting option around doing  
+- JS: Should we do a workshop on this at some point and try and dig in to the finer technical details  
+- JE: Need to use a little care, because in some cases this is quite commercially specific and we'll need to consider the mix of participants  
+- JB: Might do a selection of small working group discussions and then bring that together into a wider approach  
+- SMG: Might be able to publish some work on this: we have a nice diagram of a proposed piece of work (that hasn't started yet!) - could de-BBC it to remove references that don't make sense internally.  
+
+- JB: Thinking about doing a more interop-focused session, probably in the autumn, probably based in Manchester, UK (but with some virtual participation). Now working to confirm dates and then get something booked.
+
+## AOB
+- DA: We discussed some time ago storing JPEG-XS and what you'd put it in, and then we started thinking about how you'd do byte-range requests to find the right parts. Now we're thinking about thumbnails, and how you might deal with multiple timeranges (e.g. the hourly thumb and the 1-second thumb). Could do a thumbnail-per-object, but it produces a lot of objects.  
+- DA: Could we have some sort of decimated list of content: so we can zoom out on the list when requesting certain sorts of objects from TAMS. Similarly how do you get an index to access into the object.  
+- JB: Images is supported already, it's how TAMS Tools does thumbnails. Have seen demo of decimation in thumbs, but don't really know how it works. Talked during original images work on trick-play where you put lots of thumbs in one image and reference where they are: parked to come back to.  
+- DA: Also there's data that's like an image, but isn't an image, and is still a puzzle too  
+- JS: Possibility to add a query paramter to `GET /flows/<flowid>/segments` that is a "return rate": preferred spacing of segments returned - or generally some way to ask for a sparse list. Unsure how much that performance optimisation improves resource usage vs. doing it clientside.  
+- DA: Or ask for the range and then pick the ones you want  
+- JB/JS: Or get the segments without a presigned URL, and then come back and request a URL for the object ID  
+- JS: Get URL doesn't have to be an object URL: you could encode more into that URL like a range request: although you'd need something at the other end that understands how to read it  
+
+- SMG: You could put an index at a predictable location of your object (e.g. the first kilobyte) and then grab that first and make a range request afterwards.  
+- SMG: Or you could invent a segment format that indicates byte ranges for a big object.  
+- SMG: Or you could abuse the fMP4 init segments to store the whole object in the init segment...  
+- JS: Don't do that. Don't do crazy weird stuff. (_SMG, ed:_ fair enough)  
+
+- JS: An approach of providing a URL-per-frame isn't completely crazy for this either - we know other people are doing this  
+
+- JE: If you had a filesystem, it's fairly common that you'd have a sidecar to avoid this problem, because it told you some of the information needed to jump into the right place in the file. However it ends up being quite proprietary. Would be good to think about a way that solves this problem more openly.  
+- JS: It's ok if the architecture and implementation are proprietary, so long as the interface is not  
+- SH: Can you use TADS here?  
+- JS: Not sure: it removes the layer of indirection of going from segment listing -> URL -> media. Instead you just get some JSON back directly.
+
+- JE: Some people don't love MPEG-TS. Some people don't love that they have to implement MPEG-TS and then seek in it. Some people would like us to be more specific than the "you can implement anything you like". It might be sensible for us to try more things that deliberately don't use MPEG-TS to see if some of these problems surface.
+
+- DA: Is there another Community Call coming up?
+- SMG: There will be, but it currently isn't planned. We should plan one.
+
 # 2026-09-04
 
 *Attendees: Sam Mesterton-Gibbons (chair), Chris Swan, Glenn Skare Pedersen, James Elliott, James Sandford, Shaun H, Richard Lynton-Evans, Georgina S, David A, John Biltcliffe, Dan J*
