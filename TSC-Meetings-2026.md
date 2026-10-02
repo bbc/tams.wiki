@@ -13,6 +13,76 @@
 
 ## Topic
 -->
+# 2026-10-02
+
+*Attendees:Sam Mesterton-Gibbons (chair), Glenn Skare Pedersen, Shaun H, David A, Chris Swan, John Biltcliffe, Leila H, Georgina S, David O'D, James Elliott*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+
+## Project Board
+- [#247 types of UUID](https://github.com/bbc/tams/issues/247#issuecomment-5953621315) - Moved to backlog - some notes added inline
+
+## Governance
+SMG: Am trying to sort out getting the project contribution agreement signed  
+SMG: Once done, JS will transfer GitHub org he's holding to the Linux Foundation, then we'll get the TAMS repo moved over  
+JB: Will sort out domains and website repo once ready to transfer  
+
+SMG: We said we'd recruit more people to the TSC, and some seats would be yielded. The BBC and AWS folks need to think about who steps back.   
+SMG: Need to think about the sort of people we want to recruit and write some more person specs - let's do that in Slack and discuss next time.  
+JB: Need to figure out the makeup of people we want. Vendors, SIs, users etc. From there we can work out the detail of the people we're looking for. Makes sense to consider next time. Need to figure a timeline too.  
+JE: We're still on a journey - we know the current position is the right one for the immediate term, but that won't be our final form. So we shouldn't assume that the founders of TAMS necessarily need to immediately go from 3 members to 1 - we could consider 3 to 2 and then 2 to 1 - don't necessarily need to assume that reduction. We should discuss.  
+SMG: Yes, we should discuss that.  
+
+JE: How do we feel about referring to BBC R&D team as "founders"?  
+JB: Have been using "original authors" for the same.  
+DA: In some ways the term "founder" implies ownership (in the sense of a founder of a company) which may or may not be what we want
+
+JB: Question around the wider industry bodies. Had a discussion with SOM team who are in a similar place, and would benefit from us getting together. Discussions strongly resonated. Similar story across some other projects too.  
+SMG: There's a paper about this we've been sent from SOM (which I haven't read yet, but will).  
+JE: LPX are in a similar vein. Idea of alliances come to mind here, and given we've talked about doing some kind of event, maybe it makes sense to roll this into that space as well.  
+JB: There's probably two things here: talk of an event in around March next year and also the nearer-term governance piece.  
+SMG: Probably need to arrange that governance discussion sooner than March?  
+JB: Yes - will try and arrange  
+_...some discussion about where to host that_
+
+SMG: LF will do a press release if we have 5x members who'll support TAMS: AWS and the BBC make 2x - can we find 3x more. When LH and RW looked into this, it looks like we just need a line in support from some people.  
+_after some discussion GSP located https://raw.githubusercontent.com/jmertic/lf-landscape/refs/heads/main/landscape.yml and we have some people to go and ask now_ 
+
+## Industry Engagement
+SMG: Thinking about community calls and interop events: we should probably try and organise these things  
+_collectively agreed proposed 12th October date now too close_  
+SMG: Will go look at rooms again for BBC - CS will do the same at AWS, to try and find a date in November  
+
+SMG: Willing to run the community call  
+CS: Proposal is 15th October  
+JB: Is there anything in running events and mailing lists in the Linux Foundation  
+SMG: Believe there's a function for that (and VC/webinar)  
+DOD: Yes, there is - has some really robust capabilities  
+
+JB: Going to start the solutions page on the website. Going to change the resources page to have a Solutions page including TAMOSS, AWS implementation, others (and then Resources is things from the TSC/spec focused)  
+
+JB: Also could do with getting some more blog content. Not sales pitches, but customer stories, tech howtos, case studies etc.  
+JE: Wished I'd caught some interviews/recordings of some of what I'd seen at IBC to drip-feed into the blog. Would be kinda neat if someone manages to do that at NAB?  
+JB: Event in March might be a good opportunity to do that too  
+JB: Very easy to get content on the blog platform  
+GSP: NAB New York might be an option to do something like this too - high concentration of TAMS users  
+CS: Could see who we have at NAB NY as well - likely new SA working on this in the US  
+GSP: Will have a think about what that looks like in practice - we have a booth so can see what we can do.  
+
+## AOB
+DOD: Been working on TAMS endpoint validation tooling: runs a suite of OpenAPI spec checks against your TAMS endpoint  
+_...proceeds to give a demo_  
+
+DA: Built a non-indexed data store "TEDS" that ties together TAMS and TADS flows. Demos receiving a satellite feed and writing it into TAMS, writing all the metadata into TADS and providing an interface to explore it for compliance recording.  
+_...gives demo_
+DA: Also been working on streaming without HLS - got a 30ms keypress to glass latency  
+
 # 2026-09-18
 
 *Attendees:Sam Mesterton-Gibbons (chair), David A, James Elliott, Shaun H, Richard Lynton-Evans, John Biltcliffe, Chris Swan, James Sandford. Apologies from Glenn Skare Pedersen*
