@@ -13,6 +13,87 @@
 
 ## Topic
 -->
+# 2026-10-16
+*Attendees: Sam Mesterton-Gibbons (chair), James Sandford, Richard Lynton-Evans, James Elliott, Leila H, David O'D, John Biltclfife, Georgina S, Chris Swan, Dwayne C*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+  * Community Call
+  * Interop Event
+* Strategic review
+* AOB
+
+## Project Board
+- [#248 Flow Profiles can't be deleted](https://github.com/bbc/tams/issues/248): See [inline comment](https://github.com/bbc/tams/issues/248#issuecomment-6216679444)
+- [#239 Big picture principles](https://github.com/bbc/tams/pull/239): Review requested
+- [#198 Finding Flows to Play](https://github.com/bbc/tams/pull/239): See [inline comments](https://github.com/bbc/tams/pull/198#discussion_r4295304635)
+- [#242 Flow Status endpoint](https://github.com/bbc/tams/issues/242): Now merged
+
+## Governance Update
+SMG: Found out who in the BBC can sign the paperwork - now awaiting Linux Foundation to sign it  
+SMG: Any progress on the logo question?  
+CS: Work was done for the TAMS community: slightly grey area  
+JE: Could check logo into TAMS repo - at which point it becomes a contribution and becomes Apache 2.0  
+
+JS: What about TAMS website? Logo and assets are a part of that?  
+SMG: What's the website code licence?  
+JB: Unsure. Should put a licence on it. Apache 2.0 makes sense since that's what TAMS is  
+JE: Suggest explicitly adding the brand to the website codebase: can then use the Git workflow for tracking changes  
+CS: Versioning built into the brand kit, so having the track record in Git makes sense.  
+JB: There's a "here is the brand" page on the website - that's all in the website codebase  
+SMG: So I guess it's just a matter of setting a licence on the repo  
+
+SMG: Domain is easier - just need to do it  
+JB: Yes - there's a button to press  
+JS: Will assign ownership of GitHub org as well once the project formation step is done  
+
+JS: On the website. There's a few PRs open on the repo  
+JB: Will make a note and merge those  
+
+SMG: TSC recruitment. How many people do we want to recruit, and what type. Part of the goal of our governance work was that TAMS was owned by the community, so wouldn't want undue BBC control, but want to be lead by the rest of the TSC and community on this.  
+SMG: Propose TSC closed meeting next week for shape of person spec  
+JB: Looking at who owns the spec and contributes the most, at present that's SMG and JS: it would make sense to retain both of them for the time being  
+RLE: Agree that it makes less sense for me to stay here: not able to contribute in the same way  
+JB: Having a view from the user base is useful too. Loathe to remove a major contributor at this point in the project's lifecycle  
+RLE: Happy to step back  
+JE: Thinking about best interest for project and community  
+JS: Not too worried: still open meeting and we have other contributors (e.g. DOD) to talk us through thinking and changes. Would not expect contributors not being on the TSC would inhibit their ability to contribute to the project.  
+RLE: JS's contributions lend considerable weight to arguments put to the TSC  
+
+SMG: Will arrange a TSC session some time next week. Might make sense for us to have another "customer" in some sense, and maybe a store implementer's voice, but not sure how exactly we'd shape that.  
+JB: Makes sense to include the customer and vendor split as well, and think about where SIs fit  
+
+## Industry 
+SMG: Community call  
+CS: Tues 10, 1600 or Weds 11, 1600  
+SMG: Slight preference for Weds 11, 1600 maybe. Will find a Voice of the Vendor.  
+_Discussed rest of proposed call agenda: IBC update, TADS, spec_  
+JS: Would be good to have a more broad discussion about C2PA  
+SMG: Will follow up with C2PA team - draft PR flagged to discuss next time.  
+
+SMG: Interop event dates. Not w/c 16 Nov - BBC could host 3/4 Dec  
+DC: Excited to hear there's a planned interop. Can we welcome remote participants?  
+CS: Yes - not always as good an experience but not a blocker  
+SMG: Aware out-of-London is sometimes not ideal: higher friction  
+CS: Will have a look in both London and Manchester  
+SMG: Might make sense to have simultaneous in-person and online: trying to be in-person but host online usually isn't as good experience as leaning in to remote-first  
+ 
+## Wider Strategy & Ecosystem
+SMG: SOM and LPX and working together?  
+RLE: Thinking about running something early-mid-March bringing some of those groups together: various people working on locations and who is interested. No dates fixed yet.  
+JE: We talked about doing something on the general governance piece as well, on a shorter timeline  
+JE: Probably can start those discussions as calls: getting people together is useful, but calls are easier.  
+JB: Will follow up on SOM  
+RLE: SOM runs a bus inside a newsroom, and has a fairly clear TAMS relationship. LPX moves media from streams<->TAMS and between organisations (whereupon it might be announced on a SOM bus) and started out looking at things like SRT: would be useful to discuss how LPX/TAMS data models fit together  
+SMG: Would an LPX<->TAMS call be useful? Easy to arrange.  
+JE: Yes, let's start with that  
+JE volunteers to try and set up LPX session
+
+## AOB
+_JB gives a demo of a logging tool using TADS_
+
 # 2026-10-02
 
 *Attendees:Sam Mesterton-Gibbons (chair), Glenn Skare Pedersen, Shaun H, David A, Chris Swan, John Biltcliffe, Leila H, Georgina S, David O'D, James Elliott*
