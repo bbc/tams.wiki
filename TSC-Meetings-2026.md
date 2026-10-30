@@ -13,6 +13,44 @@
 
 ## Topic
 -->
+# 2026-10-30
+*Attendees: Sam Mesterton-Gibbons (chair), Shaun H, Glenn Skare Pedersen, James Elliott, Richard Lynton-Evans, Anton S, Leila H, Dwayne C, James Sandford, David O'D, David A*
+
+## Project Board
+- [#239 Principles on wider transformation](https://github.com/bbc/tams/pull/239) - Still awaiting review
+- [#246 C2PA Live AppNote](https://github.com/bbc/tams/pull/246) - Still awaiting conversation with both R&D internal team and Sony
+  - There's been an appnote on C2PA for some time, but this adds C2PA Live support
+  - There are two mechanisms available and it isn't clear which is the correct one among that community - it would be frustrating to require everyone in the TAMS world to support both approaches
+- [#245 alternative event stream mechanisms](https://github.com/bbc/tams/issues/245#issuecomment-6525684737) - see inline comments
+- [#163 testing suite](https://github.com/bbc/tams/issues/163#issuecomment-6525866994) - BBC R&D still working on test tools. Hoping to have them finished by end of 2026. More in inline comments
+
+## Governance Update
+
+SMG: Waiting on Linux Foundation formation team to pull together some documentation and share with the BBC to bring the TAMS org into existence. Have seen them internally chasing - will ask again next week if no further progress. Once that's done, migration of various GitHub repos and domains should happen quite quickly (but all blocked on that step).
+
+SMG: TSC held a meeting last week to discuss changing it's membership, reducing to one-org-per-seat and recruiting to fill emptied seats - JS kindly stepped in to chair.  
+JS: Don't want to remove people from the TSC while the transfer is going on, but that doesn't prevent us inviting new people to join. But that should be led by our requirements. Are doing some analysis of the spread of individuals, backgrounds and skills already on the TSC to do a gap analysis of the sort of people we'd like to fill in to make us "well-rounded". Then in the medium term it might grow slightly, and then release some of the AWS/BBC seats later to manage down the over-representation of some organisations.  
+JS: When GSP and JE joined the TSC, we did some consideration about what the TSC is for and what it was supposed to achieve (transfer of TAMS to community ownership) - much of that original remit is complete. Will revisit that question to make sure we understand our set of goals before we run off what we currently have.  
+JE: The discussion we had on test frameworks is a good example of the sort of things we need the right mix of people for.
+
+## Industry Engagement
+
+SMG: Community Call coming up on 11th Nov - now have all the parts of an agenda, will pull together people involved, confirm timings, circulate further comms early next week
+
+SMG: Still working on plans for an interop event - original plan was to hold in Manchester, but London seems to make more sense given that's where most of the people are and has limited cost implication in reality!  
+DA: Continuous flowing interop - could we run a kind of lab environment?  
+RLE: Having people together is useful to carve out time: otherwise it gets pre-empted by other things  
+JS: Secondary purpose of in-person events is that we can get into the detail of particular issues or ideas in a way that's much harder asynchronously or in a call - don't underestimate that.  
+RLE: Could be the basis and start of a lab environment: for managing how Source IDs flow around, and exchanging credentials and future approaches to auth. We discuss that, and then something more permanent comes into existence.  
+AS: Interested in types of content and profiles in use: have some specific use cases that we can see TAMS fitting, but they differ to what some others might do, so would like to have a list of formats/known content types  
+JS: Profiles feature has an ambition to define some known/common profiles that we can refer to - will still do, it's just not done. Would be good to move that forward.  
+SMG: Would be good to put together a list of what those look like - interop might be a good opportunity to do that  
+SH: Can we use that as a chance to talk about TADS too?  
+JS: No reason why not.  
+
+## AOB
+DOD: Have done some work compiling TAMS into WASM - in part to test performance, and also to look at running TAMS in a browser or an edge-based architecture. Can start leaning in to more event-based infrastructure: but those envs have hard limits on how much CPU time you can use, so we've done some good profiling
+
 # 2026-10-16
 *Attendees: Sam Mesterton-Gibbons (chair), James Sandford, Richard Lynton-Evans, James Elliott, Leila H, David O'D, John Biltclfife, Georgina S, Chris Swan, Dwayne C*
 
