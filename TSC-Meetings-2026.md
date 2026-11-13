@@ -13,6 +13,41 @@
 
 ## Topic
 -->
+# 2026-11-13
+
+*Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, James Sandford, Dwayne C, David A, David O'D, Chris Swan, Dan J, Glenn Skare Pedersen, John Biltcliffe, Shaun H, Leila H, Georgina S*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+
+## Project Board
+- [#239 Wider Transformation Principles](https://github.com/bbc/tams/pull/239): Still awaiting review
+- [#248 Flow Profiles can't be deleted](https://github.com/bbc/tams/issues/248): PR open, now needs review. One question to think about inline, now resolved
+- [#244 Full API path clarification](https://github.com/bbc/tams/issues/244): PR open - one extra para added to AppNote 14 to make it clearer. Awaiting review.
+- [#246 C2PA Live in TAMS](https://github.com/bbc/tams/pull/246): JS summarised discussion from the PR comment
+- [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): See [inline comment](https://github.com/bbc/tams/issues/245#issuecomment-6857111187)
+
+## Governance Update
+SMG: Linux Foundation came back with a couple of questions about the logo and domains: thanks JB and CS for helping with responses. Will keep chasing.  
+
+## Wider Engagement
+SMG: Community call: thoughts on putting them on tams.org/generally somewhere public?  
+DA: Yes. Could the invite be public?  
+JB: Was supposed to be public but on somewhat limited release - probably we should've pushed harder on the day. Also probably should build a d-list: one of the things to do post Linux Foundation.  
+DJ: Note that the recordings aren't invite-only, they're shared on the general channel on Slack  
+SMG: Any reason we shouldn't share them publicly?  
+JB: There's a TAMS YouTube channel - we could put them on there?  
+JS: Should, as a courtesy, seek objections from the presenters.  
+JB: Let's start from this one - will get it uploaded.  
+
+## AOB
+DOD: I have another demo to share: https://demo.tams.lwy.sh/ is a tool for exploring working with TAMS as a walkthrough running in a browser, and `curl -fsS https://api.tamoss.live/sources | jq .` is a public endpoint containing some useful media to explore  
+
 # 2026-10-30
 *Attendees: Sam Mesterton-Gibbons (chair), Shaun H, Glenn Skare Pedersen, James Elliott, Richard Lynton-Evans, Anton S, Leila H, Dwayne C, James Sandford, David O'D, David A*
 
