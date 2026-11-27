@@ -37,10 +37,13 @@ JS: No movement since last time. SMG will keep chasing.
 
 ## Wider industry engagement
 JB: Have posted the most recent call on the website. Won't post historic calls, but shall post future calls.
+
 JB: Working with David O'Dwyer to populate "Solutions" page
+
 JB: Planning to remove AWS publications from "resources" tab when publishing this, such that that tab is purely TSC + community created content
 
 JE: Hackathon being organised around LPX, TAMS, and SOM 3-4th March '27. Shall be a mix of media orgs and vendors. Hybrid event. Will engage further with TSC to firm up details before publishing wider.
+
 RLE: Aiming to have a v2.0 LPX spec for this event
 
 ## Wider strategic review
@@ -48,13 +51,22 @@ JE: Reviewed Sam's document (in [PR #239](https://github.com/bbc/tams/pull/239))
 
 ## AOB
 SH: Exploring means to report usage in Object store on shared instances. In some Object Store implementations, this would require scanning all objects or recording sizes.
+
 JB: Points to Storage Backends feature
+
 DOD: How accurate would recording sizes over time be?
+
 SH: Can Storage Backends have multiple buckets in the same type and location
+
 JS: Yes
 SH: Should there be endpoints for registering new Storage Backends?
+
 JS: We assumed this must be done on deploy due to the requirement for the Service to gain permissions to create Objects/URLs on the new storage backend
+
+
 DOD: Will be presenting TAMS to an AI meetup next week
+
+
 JS: I presented TAMS & TADS to EBU AI Evaluation Group on Weds. Inter-org auth came up again. We should probably look at getting some interested parties together to gather use cases.
 
 
