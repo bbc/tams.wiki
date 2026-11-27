@@ -15,7 +15,7 @@
 -->
 # 2026-11-27
 
-*Attendees: James Sandford, David O'Dwyer, Richard Lynton-Evans, James Elliott, John Biltcliffe, Shaun Hirst, Leila Hoyle*
+*Attendees: James Sandford, David O'Dwyer, Richard Lynton-Evans, James Elliott, John Biltcliffe, Shaun Hirst, Leila Hoyle, Georgina Shippey*
 
 ## Agenda
 * Review the project board, look at open/blocked PRs and TAMS continuous improvement
