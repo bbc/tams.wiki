@@ -13,6 +13,51 @@
 
 ## Topic
 -->
+# 2026-11-27
+
+*Attendees: James Sandford, David O'Dwyer, Richard Lynton-Evans, James Elliott, John Biltcliffe, Shaun Hirst, Leila Hoyle*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+## Project Board
+* [#249 Support UUID versions 6-8 for IDs](https://github.com/bbc/tams/pull/249): Awaiting ADR and minor changes
+* [#251 Clarifying path references when refering to TAMS content](https://github.com/bbc/tams/pull/251): Ready to merge
+* [#250 Delete flow profiles](https://github.com/bbc/tams/pull/250): Ready to merge
+* [#254 Read-only token for the CI workflow jobs and a lockfile for the workflow actions](https://github.com/bbc/tams/pull/254): 
+* [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): 
+* [#252 Spec does not define 401, 5xx or error response bodies, limiting generated clients](https://github.com/bbc/tams/issues/252): 
+
+## Governance
+JS: No movement since last time. SMG will keep chasing.
+
+## Wider industry engagement
+JB: Have posted the most recent call on the website. Won't post historic calls, but shall post future calls.
+JB: Working with David O'Dwyer to populate "Solutions" page
+JB: Planning to remove AWS publications from "resources" tab when publishing this, such that that tab is purely TSC + community created content
+
+JE: Hackathon being organised around LPX, TAMS, and SOM 3-4th March '27. Shall be a mix of media orgs and vendors. Hybrid event. Will engage further with TSC to firm up details before publishing wider.
+RLE: Aiming to have a v2.0 LPX spec for this event
+
+## Wider strategic review
+JE: Reviewed Sam's document (in [PR #239](https://github.com/bbc/tams/pull/239)) and provided feedback
+
+## AOB
+SH: Exploring means to report usage in Object store on shared instances. In some Object Store implementations, this would require scanning all objects or recording sizes.
+JB: Points to Storage Backends feature
+DOD: How accurate would recording sizes over time be?
+SH: Can Storage Backends have multiple buckets in the same type and location
+JS: Yes
+SH: Should there be endpoints for registering new Storage Backends?
+JS: We assumed this must be done on deploy due to the requirement for the Service to gain permissions to create Objects/URLs on the new storage backend
+DOD: Will be presenting TAMS to an AI meetup next week
+JS: I presented TAMS & TADS to EBU AI Evaluation Group on Weds. Inter-org auth came up again. We should probably look at getting some interested parties together to gather use cases.
+
+
 # 2026-11-13
 
 *Attendees: Sam Mesterton-Gibbons (chair), Richard Lynton-Evans, James Sandford, Dwayne C, David A, David O'D, Chris Swan, Dan J, Glenn Skare Pedersen, John Biltcliffe, Shaun H, Leila H, Georgina S*
