@@ -28,9 +28,9 @@
 * [#249 Support UUID versions 6-8 for IDs](https://github.com/bbc/tams/pull/249): Awaiting ADR and minor changes
 * [#251 Clarifying path references when refering to TAMS content](https://github.com/bbc/tams/pull/251): Ready to merge
 * [#250 Delete flow profiles](https://github.com/bbc/tams/pull/250): Ready to merge
-* [#254 Read-only token for the CI workflow jobs and a lockfile for the workflow actions](https://github.com/bbc/tams/pull/254): 
-* [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): 
-* [#252 Spec does not define 401, 5xx or error response bodies, limiting generated clients](https://github.com/bbc/tams/issues/252): 
+* [#254 Read-only token for the CI workflow jobs and a lockfile for the workflow actions](https://github.com/bbc/tams/pull/254): Shall re-create changes for security purposes
+* [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): No movement
+* [#252 Spec does not define 401, 5xx or error response bodies, limiting generated clients](https://github.com/bbc/tams/issues/252): SH to put together PR
 
 ## Governance
 JS: No movement since last time. SMG will keep chasing.
