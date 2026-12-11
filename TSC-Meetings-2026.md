@@ -13,6 +13,41 @@
 
 ## Topic
 -->
+# 2026-12-11
+
+*Attendees: Sam Mesterton-Gibbons (chair), Anton S, James Sandford, James Elliott, David O'D, John Biltcliffe, Georgina S*
+
+## Agenda
+* Review the project board, look at open/blocked PRs and TAMS continuous improvement
+* Progress of governance process
+* Wider industry engagement
+* Strategic review
+* AOB
+
+## Project Board
+
+- [#239 Principles and wider transformation](https://github.com/bbc/tams/pull/239#issuecomment-7623740041): Rework done based on review comments, re-review welcome
+- [#245 Alternative event stream mechanisms](https://github.com/bbc/tams/issues/245): Will come back to next time
+- [#255 Captions and Teletext in data flows](https://github.com/bbc/tams/issues/255#issuecomment-7624151343): Discussed alongside [#259](https://github.com/bbc/tams/issues/259): will start with the latter's ADR first
+- [#259 Raw ANC in data Flows](https://github.com/bbc/tams/issues/259#issuecomment-7624135171): Discussed alongside above: AS will write ADR and come back to continue discussion after that
+- [#256 Object Timerange confusion](https://github.com/bbc/tams/issues/256): Bug, now fixed and merged
+https://github.com/bbc/tams/issues/256 is merged
+- [#257 Using out-of-band credentials](https://github.com/bbc/tams/issues/257#issuecomment-7624365101): Spec says you can either use presigned URLs, same-origin credentials or out-of-band, the latter not being defined or specified. Encompasses things like AWS IAM without embedding IAM into the spec. Had a discussion on how to make that usable in practice: answer is that you have to be able to derive from the URL what the resources and elements you need are. Probably we add a SHOULD to the spec saying that it won't work if you can't parse the URL.
+- [#261 Storage backend parameter details](https://github.com/bbc/tams/issues/261): Moving away from semi-structured strings on storage backends didn't include a new appnote telling you how to fill in the various specific fields for common hyperscaler storage products. There probably should be one
+- [#262 additionalProperties set in wrong place](https://github.com/bbc/tams/issues/262): Will fix
+- [#263 Batch DELETE](https://github.com/bbc/tams/issues/263#issuecomment-7624523610): Not clear that the use case outweighs the added complexity
+- [#264 Header formats, limits, cycles](https://github.com/bbc/tams/issues/264#issuecomment-7625386934): Extensive discussion on the points raised: DJ will split out into separate tickets to consider individual work items
+
+## Other spec-related items
+JB mentions the multipart GetPart API - might be of interest but doesn't remove the need for TAMS because the segments may not be decodable. Is drafting a blog post
+
+AS: Would be interested in a way of doing batch-writing of re-used segments  
+SMG: See https://github.com/bbc/tams/blob/main/docs/adr/0024-source-level-edit.md for an exploration of some of the complexity in there - happy to take a proposal on that.  
+JB: Not entirely a "no", more we ran out of bandwidth to explore it at the time and parked the problem for now.  
+
+## Governance Update
+SMG: Linux Foundation have responded with questions about logo and domains which CS and JB have fielded. Now expecting DocuSign links to finalise formation.  
+
 # 2026-11-27
 
 *Attendees: James Sandford, David O'Dwyer, Richard Lynton-Evans, James Elliott, John Biltcliffe, Shaun Hirst, Leila Hoyle, Georgina Shippey*
